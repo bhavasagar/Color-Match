@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  user-select: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* Game color palette — resolved per theme */
+:root {
+  --c-red:        #E53E3E;   /* vivid red        */
+  --c-yellow:     #9A8E00;   /* dark pure yellow, H≈56° — clearly yellow, not orange */
+  --c-green:      #16A34A;   /* green-600        */
+  --c-blue:       #2563EB;   /* blue-600         */
+  --dot-inactive: #E2E8F0;
+}
+
+.dark {
+  --c-red:        #FC8181;   /* rose-300, vivid on dark   */
+  --c-yellow:     #FDE047;   /* yellow-300, pure bright yellow on dark */
+  --c-green:      #4ADE80;   /* green-400        */
+  --c-blue:       #60A5FA;   /* blue-400         */
+  --dot-inactive: #374151;
+}
